@@ -2,7 +2,7 @@
 
 A responsive portfolio website that presents my profile, skills, projects and contact details. Built with plain HTML, CSS and JavaScript, with no frameworks or build step.
 
-**Live demo:** https://YOUR-USERNAME.github.io/portfolio/
+**Live demo:** https://subham07-tech.github.io/portfolio/
 
 ## Features
 
