@@ -1,0 +1,31 @@
+:root{color-scheme:light;--bg:#eef3f1;--ink:#14302b;--card:#fff;--accent:#b8285a;--on:#fff;--line:#b9cbc5}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#10231f;--ink:#e7f1ed;--card:#18322c;--accent:#ff8fb4;--on:#2a0613;--line:#36564d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Trebuchet MS",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+header,main,footer{width:min(100% - 2rem,62rem);margin-inline:auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:2px solid var(--ink)}
+a{color:inherit}
+.brand{font-weight:700;text-decoration:none}
+nav{display:flex;gap:1.5rem}
+nav a{text-decoration:none}
+nav a[aria-current]{border-bottom:3px solid var(--accent)}
+#menu{display:none}
+main{flex:1;padding:3rem 0}
+h1,h2{font-family:Georgia,serif;line-height:1.15}
+h1{font-size:clamp(2rem,5vw,3rem);margin-top:0}
+.hero{padding:8vh 0}
+.hero h1{font-size:clamp(2.5rem,8vw,5.5rem);max-width:13ch}
+p{max-width:65ch}
+.btn,button{font:inherit;cursor:pointer;display:inline-block;padding:.6rem 1.2rem;border:2px solid var(--accent);background:var(--accent);color:var(--on);text-decoration:none;margin:0 .5rem .5rem 0}
+.alt,#menu,.filters button[aria-pressed=false]{background:transparent;color:var(--ink)}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none}
+.skills li{border:1px solid var(--line);padding:.3rem .8rem;background:var(--card)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin-top:1rem}
+article{background:var(--card);border-top:5px solid var(--accent);padding:1.25rem}
+article[hidden]{display:none}
+form{max-width:32rem}
+label{display:block;margin-bottom:1rem}
+input,textarea{display:block;width:100%;font:inherit;padding:.6rem;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+footer{padding:1.5rem 0;border-top:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){#menu{display:block;margin:0}nav{display:none;width:100%;flex-direction:column;gap:.75rem;padding-top:1rem}nav.open{display:flex}nav a{align-self:flex-start}}
